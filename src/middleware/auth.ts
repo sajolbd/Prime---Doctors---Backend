@@ -49,22 +49,28 @@ declare global {
   }
 }
 
-function readToken(req: Request, cookieName: string): string | null {
+/**
+ * Token candidates in priority order: cookie first, then the Authorization
+ * header. Trying both matters when a browser holds a stale/invalid cookie —
+ * the header must still get a chance to authenticate the request.
+ */
+function tokenCandidates(req: Request, cookieName: string): string[] {
+  const candidates: string[] = [];
   const fromCookie = req.cookies?.[cookieName];
-  if (fromCookie) return fromCookie;
+  if (fromCookie) candidates.push(fromCookie);
   const header = req.headers.authorization;
-  if (header?.startsWith('Bearer ')) return header.slice(7);
-  return null;
+  if (header?.startsWith('Bearer ')) candidates.push(header.slice(7));
+  return candidates;
 }
 
 /** Optional: attaches the patient user when a valid token is present. */
 export function attachUser(req: Request, _res: Response, next: NextFunction): void {
-  const token = readToken(req, USER_COOKIE);
-  if (token) {
+  for (const token of tokenCandidates(req, USER_COOKIE)) {
     try {
       req.user = jwt.verify(token, env.jwtSecret) as UserTokenPayload;
+      break;
     } catch {
-      // invalid/expired token — treat as anonymous
+      // invalid/expired token — try the next candidate
     }
   }
   next();
@@ -72,17 +78,17 @@ export function attachUser(req: Request, _res: Response, next: NextFunction): vo
 
 /** Optional: attaches the admin/staff identity when a valid token is present. */
 export async function attachAdmin(req: Request, _res: Response, next: NextFunction): Promise<void> {
-  const token = readToken(req, ADMIN_COOKIE);
-  if (token) {
+  for (const token of tokenCandidates(req, ADMIN_COOKIE)) {
     try {
       const payload = jwt.verify(token, env.jwtSecret) as AdminTokenPayload;
       const staff = await Staff.findById(payload.sub).lean();
       if (staff && staff.active) {
         req.admin = payload;
         req.staffDoc = { role: staff.role, active: staff.active };
+        break;
       }
     } catch {
-      // invalid/expired token — treat as anonymous
+      // invalid/expired token — try the next candidate
     }
   }
   next();

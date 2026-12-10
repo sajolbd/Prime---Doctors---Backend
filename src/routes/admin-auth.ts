@@ -16,8 +16,11 @@ adminAuthRouter.post('/login', asyncHandler(async (req, res) => {
   }
 
   const payload = { sub: String(staff._id), username: staff.username, role: staff.role };
-  res.cookie(ADMIN_COOKIE, signAdminToken(payload), cookieOptions(60 * 60 * 24 * 7));
-  res.json({ user: { username: staff.username, role: staff.role } });
+  const token = signAdminToken(payload);
+  res.cookie(ADMIN_COOKIE, token, cookieOptions(60 * 60 * 24 * 7));
+  // The token is also returned in the body so cookie-blocked browsers can
+  // authenticate with an Authorization: Bearer header instead.
+  res.json({ user: { username: staff.username, role: staff.role }, token });
 }));
 
 adminAuthRouter.get('/me', attachAdmin, (req, res) => {
