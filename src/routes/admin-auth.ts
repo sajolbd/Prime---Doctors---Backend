@@ -2,10 +2,11 @@ import { Router } from 'express';
 import bcrypt from 'bcryptjs';
 import { Staff } from '../models/staff.js';
 import { ADMIN_COOKIE, attachAdmin, cookieOptions, signAdminToken } from '../middleware/auth.js';
+import { asyncHandler } from '../lib/async-handler.js';
 
 export const adminAuthRouter = Router();
 
-adminAuthRouter.post('/login', async (req, res) => {
+adminAuthRouter.post('/login', asyncHandler(async (req, res) => {
   const username = String(req.body?.username ?? '').trim().toLowerCase();
   const password = String(req.body?.password ?? '');
 
@@ -17,7 +18,7 @@ adminAuthRouter.post('/login', async (req, res) => {
   const payload = { sub: String(staff._id), username: staff.username, role: staff.role };
   res.cookie(ADMIN_COOKIE, signAdminToken(payload), cookieOptions(60 * 60 * 24 * 7));
   res.json({ user: { username: staff.username, role: staff.role } });
-});
+}));
 
 adminAuthRouter.get('/me', attachAdmin, (req, res) => {
   if (!req.admin) return res.json({ user: null });

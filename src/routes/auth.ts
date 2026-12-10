@@ -4,13 +4,14 @@ import { User } from '../models/user.js';
 import { ResetCode } from '../models/reset-code.js';
 import { USER_COOKIE, attachUser, cookieOptions, requireUser, signUserToken } from '../middleware/auth.js';
 import { env } from '../config/env.js';
+import { asyncHandler } from '../lib/async-handler.js';
 
 export const authRouter = Router();
 
 const BD_PHONE_RE = /^01\d{9}$/;
 const DEMO_RESET_CODE = '123456';
 
-authRouter.post('/register', async (req, res) => {
+authRouter.post('/register', asyncHandler(async (req, res) => {
   const phone = String(req.body?.phone ?? '').trim();
   const name = String(req.body?.name ?? '').trim();
   const password = String(req.body?.password ?? '');
@@ -27,9 +28,9 @@ authRouter.post('/register', async (req, res) => {
   const payload = { sub: String(user._id), phone: user.phone, name: user.name };
   res.cookie(USER_COOKIE, signUserToken(payload), cookieOptions(60 * 60 * 24 * 30));
   res.json({ user: { phone: user.phone, name: user.name } });
-});
+}));
 
-authRouter.post('/login', async (req, res) => {
+authRouter.post('/login', asyncHandler(async (req, res) => {
   const phone = String(req.body?.phone ?? '').trim();
   const password = String(req.body?.password ?? '');
   if (!BD_PHONE_RE.test(phone)) return res.status(400).json({ error: 'invalid_phone' });
@@ -41,7 +42,7 @@ authRouter.post('/login', async (req, res) => {
   const payload = { sub: String(user._id), phone: user.phone, name: user.name };
   res.cookie(USER_COOKIE, signUserToken(payload), cookieOptions(60 * 60 * 24 * 30));
   res.json({ user: { phone: user.phone, name: user.name } });
-});
+}));
 
 authRouter.post('/logout', (_req, res) => {
   res.clearCookie(USER_COOKIE, { path: '/' });
@@ -53,7 +54,7 @@ authRouter.get('/me', attachUser, requireUser, (req, res) => {
 });
 
 /** Demo forgot-password: false when no account exists for the number. */
-authRouter.post('/forgot', async (req, res) => {
+authRouter.post('/forgot', asyncHandler(async (req, res) => {
   const phone = String(req.body?.phone ?? '').trim();
   const user = await User.findOne({ phone }).lean();
   if (!user) return res.json({ exists: false });
@@ -67,9 +68,9 @@ authRouter.post('/forgot', async (req, res) => {
     expiresAt: new Date(Date.now() + env.resetCodeTtlMinutes * 60_000),
   });
   res.json({ exists: true });
-});
+}));
 
-authRouter.post('/reset', async (req, res) => {
+authRouter.post('/reset', asyncHandler(async (req, res) => {
   const phone = String(req.body?.phone ?? '').trim();
   const code = String(req.body?.code ?? '').trim();
   const newPassword = String(req.body?.newPassword ?? '');
@@ -86,4 +87,4 @@ authRouter.post('/reset', async (req, res) => {
   await User.updateOne({ phone }, { passwordHash });
   await ResetCode.deleteMany({ phone });
   res.json({ ok: true });
-});
+}));
