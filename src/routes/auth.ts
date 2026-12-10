@@ -26,8 +26,11 @@ authRouter.post('/register', asyncHandler(async (req, res) => {
   const passwordHash = await bcrypt.hash(password, 10);
   const user = await User.create({ phone, name, passwordHash });
   const payload = { sub: String(user._id), phone: user.phone, name: user.name };
-  res.cookie(USER_COOKIE, signUserToken(payload), cookieOptions(60 * 60 * 24 * 30));
-  res.json({ user: { phone: user.phone, name: user.name } });
+  const token = signUserToken(payload);
+  res.cookie(USER_COOKIE, token, cookieOptions(60 * 60 * 24 * 30));
+  // Token also goes in the body so cookie-blocked browsers can use the
+  // Authorization: Bearer header instead.
+  res.json({ user: { phone: user.phone, name: user.name }, token });
 }));
 
 authRouter.post('/login', asyncHandler(async (req, res) => {
@@ -40,8 +43,11 @@ authRouter.post('/login', asyncHandler(async (req, res) => {
     return res.status(401).json({ error: 'invalid_credentials' });
   }
   const payload = { sub: String(user._id), phone: user.phone, name: user.name };
-  res.cookie(USER_COOKIE, signUserToken(payload), cookieOptions(60 * 60 * 24 * 30));
-  res.json({ user: { phone: user.phone, name: user.name } });
+  const token = signUserToken(payload);
+  res.cookie(USER_COOKIE, token, cookieOptions(60 * 60 * 24 * 30));
+  // Token also goes in the body so cookie-blocked browsers can use the
+  // Authorization: Bearer header instead.
+  res.json({ user: { phone: user.phone, name: user.name }, token });
 }));
 
 authRouter.post('/logout', (_req, res) => {
