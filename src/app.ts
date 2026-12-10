@@ -42,6 +42,12 @@ app.use(
 app.use(express.json({ limit: '1mb' }));
 app.use(cookieParser());
 
+// Friendly root response — opening the backend URL in a browser shows that
+// the API is alive (the real endpoints all live under /api).
+app.get('/', (_req, res) => {
+  res.json({ name: 'PrimeDoctors API', status: 'ok', health: '/api/health' });
+});
+
 app.get('/api/health', (_req, res) => {
   res.json({ ok: true, time: new Date().toISOString() });
 });
