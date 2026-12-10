@@ -20,8 +20,12 @@ export default async function handler(req: unknown, res: unknown): Promise<void>
     await ensureDatabase();
   } catch (error) {
     console.error('Database connect failed:', error);
+    const raw = error instanceof Error ? error.message : String(error);
+    // Never leak credentials — scrub anything that looks like user:pass@
+    const message = raw.replace(/:\/\/([^:]+):([^@]+)@/g, '://$1:***@');
     (res as { status(code: number): { json(body: unknown): void } }).status(500).json({
       error: 'db_unavailable',
+      message,
     });
     return;
   }
