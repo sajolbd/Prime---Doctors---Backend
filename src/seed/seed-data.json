@@ -1,0 +1,1245 @@
+{
+  "doctors": [
+    {
+      "id": "d-01",
+      "name_en": "Dr. Ayesha Rahman",
+      "name_bn": "ডা. আয়েশা রহমান",
+      "bmdcNo": "A-51101",
+      "degrees": [
+        "MBBS",
+        "FCPS (Cardiology)"
+      ],
+      "specialityId": "cardiology",
+      "fee": 1200,
+      "mode": "physical",
+      "division": "Dhaka",
+      "district": "Dhaka",
+      "area": "Dhanmondi",
+      "schedule": [
+        {
+          "day": "sun",
+          "start": "17:00",
+          "end": "21:00",
+          "capacity": 20
+        },
+        {
+          "day": "wed",
+          "start": "17:00",
+          "end": "21:00",
+          "capacity": 20
+        }
+      ],
+      "experienceYears": 14,
+      "gender": "female",
+      "languages": [
+        "bn",
+        "en"
+      ],
+      "bio_en": "Senior consultant treating hypertension, coronary artery disease and heart failure.",
+      "bio_bn": "উচ্চ রক্তচাপ, করোনারি আর্টারি রোগ ও হার্ট ফেইলিউরে অভিজ্ঞ সিনিয়র কনসালট্যান্ট।"
+    },
+    {
+      "id": "d-02",
+      "name_en": "Dr. Mahmudul Hasan",
+      "name_bn": "ডা. মাহমুদুল হাসান",
+      "bmdcNo": "A-51102",
+      "degrees": [
+        "MBBS",
+        "D-Card"
+      ],
+      "specialityId": "cardiology",
+      "fee": 900,
+      "mode": "physical",
+      "division": "Dhaka",
+      "district": "Dhaka",
+      "area": "Banani",
+      "schedule": [
+        {
+          "day": "mon",
+          "start": "16:00",
+          "end": "20:00",
+          "capacity": 16
+        }
+      ],
+      "experienceYears": 9,
+      "gender": "male",
+      "languages": [
+        "bn",
+        "en"
+      ],
+      "bio_en": "Focused on preventive cardiology, ECG interpretation and chest-pain evaluation.",
+      "bio_bn": "প্রতিরোধমূলক হৃদরোগ চিকিৎসা, ইসিজি ও বুকের ব্যথা মূল্যায়নে অভিজ্ঞ।"
+    },
+    {
+      "id": "d-03",
+      "name_en": "Dr. Farhana Akter",
+      "name_bn": "ডা. ফারহানা আক্তার",
+      "bmdcNo": "A-51103",
+      "degrees": [
+        "MBBS",
+        "DDV"
+      ],
+      "specialityId": "dermatology",
+      "fee": 800,
+      "mode": "physical",
+      "division": "Dhaka",
+      "district": "Dhaka",
+      "area": "Mirpur",
+      "schedule": [
+        {
+          "day": "tue",
+          "start": "17:00",
+          "end": "20:00",
+          "capacity": 18
+        },
+        {
+          "day": "thu",
+          "start": "17:00",
+          "end": "20:00",
+          "capacity": 18
+        }
+      ],
+      "experienceYears": 11,
+      "gender": "female",
+      "languages": [
+        "bn",
+        "en"
+      ],
+      "bio_en": "Treats acne, eczema, fungal infections, hair fall and allergic skin conditions.",
+      "bio_bn": "ব্রণ, একজিমা, ফাঙ্গাস সংক্রমণ, চুল পড়া ও অ্যালার্জিক চর্মরোগে অভিজ্ঞ।"
+    },
+    {
+      "id": "d-04",
+      "name_en": "Dr. Imran Kabir",
+      "name_bn": "ডা. ইমরান কবির",
+      "bmdcNo": "A-51104",
+      "degrees": [
+        "MBBS",
+        "DDV"
+      ],
+      "specialityId": "dermatology",
+      "fee": 700,
+      "mode": "physical",
+      "division": "Chattogram",
+      "district": "Chattogram",
+      "area": "Agrabad",
+      "schedule": [
+        {
+          "day": "sat",
+          "start": "16:00",
+          "end": "19:00",
+          "capacity": 14
+        }
+      ],
+      "experienceYears": 7,
+      "gender": "male",
+      "languages": [
+        "bn",
+        "en"
+      ],
+      "bio_en": "Skin, sexual health and cosmetic dermatology consultations.",
+      "bio_bn": "চর্মরোগ, যৌন স্বাস্থ্য ও কসমেটিক ডার্মাটোলজি পরামর্শ।"
+    },
+    {
+      "id": "d-05",
+      "name_en": "Dr. Nusrat Jahan",
+      "name_bn": "ডা. নুসরাত জাহান",
+      "bmdcNo": "A-51105",
+      "degrees": [
+        "MBBS",
+        "FCPS (Paediatrics)"
+      ],
+      "specialityId": "pediatrics",
+      "fee": 900,
+      "mode": "physical",
+      "division": "Dhaka",
+      "district": "Dhaka",
+      "area": "Uttara",
+      "schedule": [
+        {
+          "day": "sun",
+          "start": "10:00",
+          "end": "13:00",
+          "capacity": 20
+        },
+        {
+          "day": "thu",
+          "start": "10:00",
+          "end": "13:00",
+          "capacity": 20
+        }
+      ],
+      "experienceYears": 12,
+      "gender": "female",
+      "languages": [
+        "bn",
+        "en"
+      ],
+      "bio_en": "Newborn care, childhood nutrition, vaccination schedules and common illnesses.",
+      "bio_bn": "নবজাতকের যত্ন, শিশুর পুষ্টি, টিকাদান ও সাধারণ রোগে অভিজ্ঞ।"
+    },
+    {
+      "id": "d-06",
+      "name_en": "Dr. Rafiqul Islam",
+      "name_bn": "ডা. রফিকুল ইসলাম",
+      "bmdcNo": "A-51106",
+      "degrees": [
+        "MBBS",
+        "DCH"
+      ],
+      "specialityId": "pediatrics",
+      "fee": 600,
+      "mode": "physical",
+      "division": "Khulna",
+      "district": "Khulna",
+      "area": "Sonadanga",
+      "schedule": [
+        {
+          "day": "mon",
+          "start": "17:00",
+          "end": "20:00",
+          "capacity": 16
+        },
+        {
+          "day": "thu",
+          "start": "17:00",
+          "end": "20:00",
+          "capacity": 16
+        }
+      ],
+      "experienceYears": 15,
+      "gender": "male",
+      "languages": [
+        "bn"
+      ],
+      "bio_en": "Childhood pneumonia, diarrhoea and growth monitoring specialist.",
+      "bio_bn": "শিশুর নিউমোনিয়া, ডায়রিয়া ও বৃদ্ধি পরিবেক্ষণে বিশেষজ্ঞ।"
+    },
+    {
+      "id": "d-07",
+      "name_en": "Dr. Shireen Hoque",
+      "name_bn": "ডা. শিরিন হক",
+      "bmdcNo": "A-51107",
+      "degrees": [
+        "MBBS",
+        "FCPS (Gynae & Obs)"
+      ],
+      "specialityId": "gynecology",
+      "fee": 1100,
+      "mode": "physical",
+      "division": "Dhaka",
+      "district": "Dhaka",
+      "area": "Dhanmondi",
+      "schedule": [
+        {
+          "day": "sat",
+          "start": "17:00",
+          "end": "21:00",
+          "capacity": 18
+        },
+        {
+          "day": "wed",
+          "start": "17:00",
+          "end": "21:00",
+          "capacity": 18
+        }
+      ],
+      "experienceYears": 16,
+      "gender": "female",
+      "languages": [
+        "bn",
+        "en"
+      ],
+      "bio_en": "Pregnancy care, infertility counselling and gynaecological surgery.",
+      "bio_bn": "প্রেগন্যান্সি যত্ন, বন্ধ্যাত্ব পরামর্শ ও স্ত্রীরোগ সার্জারিতে অভিজ্ঞ।"
+    },
+    {
+      "id": "d-08",
+      "name_en": "Dr. Sabina Yasmin",
+      "name_bn": "ডা. সাবিনা ইয়াসমিন",
+      "bmdcNo": "A-51108",
+      "degrees": [
+        "MBBS",
+        "MCPS (Gynae)"
+      ],
+      "specialityId": "gynecology",
+      "fee": 850,
+      "mode": "physical",
+      "division": "Sylhet",
+      "district": "Sylhet",
+      "area": "Ambarkhana",
+      "schedule": [
+        {
+          "day": "sun",
+          "start": "16:00",
+          "end": "19:00",
+          "capacity": 14
+        }
+      ],
+      "experienceYears": 8,
+      "gender": "female",
+      "languages": [
+        "bn",
+        "en"
+      ],
+      "bio_en": "Antenatal check-ups, period problems and PCOS management.",
+      "bio_bn": "গর্ভকালীন চেকআপ, মাসিকের সমস্যা ও পিসিওএস চিকিৎসা।"
+    },
+    {
+      "id": "d-09",
+      "name_en": "Dr. Arif Chowdhury",
+      "name_bn": "ডা. আরিফ চৌধুরী",
+      "bmdcNo": "A-51109",
+      "degrees": [
+        "MBBS",
+        "MS (Orthopedics)"
+      ],
+      "specialityId": "orthopedics",
+      "fee": 1000,
+      "mode": "physical",
+      "division": "Dhaka",
+      "district": "Dhaka",
+      "area": "Banani",
+      "schedule": [
+        {
+          "day": "mon",
+          "start": "17:00",
+          "end": "20:00",
+          "capacity": 16
+        },
+        {
+          "day": "thu",
+          "start": "17:00",
+          "end": "20:00",
+          "capacity": 16
+        }
+      ],
+      "experienceYears": 10,
+      "gender": "male",
+      "languages": [
+        "bn",
+        "en"
+      ],
+      "bio_en": "Sports injuries, fracture care and joint replacement consultations.",
+      "bio_bn": "খেলার ইনজুরি, ফ্র্যাকচার চিকিৎসা ও জয়েন্ট প্রতিস্থাপন পরামর্শ।"
+    },
+    {
+      "id": "d-10",
+      "name_en": "Dr. Kamrul Hasan",
+      "name_bn": "ডা. কামরুল হাসান",
+      "bmdcNo": "A-51110",
+      "degrees": [
+        "MBBS",
+        "D-Ortho"
+      ],
+      "specialityId": "orthopedics",
+      "fee": 750,
+      "mode": "physical",
+      "division": "Rajshahi",
+      "district": "Rajshahi",
+      "area": "Shaheb Bazar",
+      "schedule": [
+        {
+          "day": "tue",
+          "start": "16:00",
+          "end": "19:00",
+          "capacity": 14
+        },
+        {
+          "day": "sat",
+          "start": "16:00",
+          "end": "19:00",
+          "capacity": 14
+        }
+      ],
+      "experienceYears": 6,
+      "gender": "male",
+      "languages": [
+        "bn",
+        "en"
+      ],
+      "bio_en": "Back pain, arthritis and general orthopedic problems.",
+      "bio_bn": "কোমর ব্যথা, আর্থ্রাইটিস ও সাধারণ হাড়-জোড়ার সমস্যা।"
+    },
+    {
+      "id": "d-11",
+      "name_en": "Dr. Samira Khatun",
+      "name_bn": "ডা. সামিরা খাতুন",
+      "bmdcNo": "A-51111",
+      "degrees": [
+        "MBBS",
+        "FCPS (ENT)"
+      ],
+      "specialityId": "ent",
+      "fee": 900,
+      "mode": "physical",
+      "division": "Dhaka",
+      "district": "Dhaka",
+      "area": "Mirpur",
+      "schedule": [
+        {
+          "day": "wed",
+          "start": "17:00",
+          "end": "20:00",
+          "capacity": 16
+        }
+      ],
+      "experienceYears": 9,
+      "gender": "female",
+      "languages": [
+        "bn",
+        "en"
+      ],
+      "bio_en": "Sinusitis, tonsillitis, ear infections and hearing assessment.",
+      "bio_bn": "সাইনোসাইটিস, টনসিলাইটিস, কানের সংক্রমণ ও শ্রবণ পরীক্ষা।"
+    },
+    {
+      "id": "d-12",
+      "name_en": "Dr. Zahid Hasan",
+      "name_bn": "ডা. জাহিদ হাসান",
+      "bmdcNo": "A-51112",
+      "degrees": [
+        "MBBS",
+        "DLO"
+      ],
+      "specialityId": "ent",
+      "fee": 700,
+      "mode": "physical",
+      "division": "Chattogram",
+      "district": "Chattogram",
+      "area": "Khulshi",
+      "schedule": [
+        {
+          "day": "sun",
+          "start": "16:00",
+          "end": "19:00",
+          "capacity": 14
+        },
+        {
+          "day": "wed",
+          "start": "16:00",
+          "end": "19:00",
+          "capacity": 14
+        }
+      ],
+      "experienceYears": 12,
+      "gender": "male",
+      "languages": [
+        "bn",
+        "en"
+      ],
+      "bio_en": "Vertigo evaluation, nasal polyp and throat surgery consultations.",
+      "bio_bn": "ভারসাগলী মূল্যায়ন, নাকের পলিপ ও গলার সার্জারি পরামর্শ।"
+    },
+    {
+      "id": "d-13",
+      "name_en": "Dr. Golam Kibria",
+      "name_bn": "ডা. গোলাম কিবরিয়া",
+      "bmdcNo": "A-51113",
+      "degrees": [
+        "MBBS",
+        "FCPS (Medicine)"
+      ],
+      "specialityId": "gastroenterology",
+      "fee": 1100,
+      "mode": "physical",
+      "division": "Dhaka",
+      "district": "Dhaka",
+      "area": "Dhanmondi",
+      "schedule": [
+        {
+          "day": "tue",
+          "start": "17:00",
+          "end": "21:00",
+          "capacity": 18
+        },
+        {
+          "day": "sat",
+          "start": "17:00",
+          "end": "21:00",
+          "capacity": 18
+        }
+      ],
+      "experienceYears": 13,
+      "gender": "male",
+      "languages": [
+        "bn",
+        "en"
+      ],
+      "bio_en": "Acidity, gastritis, hepatitis and endoscopy-based evaluation.",
+      "bio_bn": "অ্যাসিডিটি, গ্যাস্ট্রাইটিস, হেপাটাইটিস ও এন্ডোস্কপি মূল্যায়ন।"
+    },
+    {
+      "id": "d-14",
+      "name_en": "Dr. Priyanka Das",
+      "name_bn": "ডা. প্রিয়াঙ্কা দাস",
+      "bmdcNo": "A-51114",
+      "degrees": [
+        "MBBS",
+        "MD (Gastroenterology)"
+      ],
+      "specialityId": "gastroenterology",
+      "fee": 950,
+      "mode": "physical",
+      "division": "Dhaka",
+      "district": "Dhaka",
+      "area": "Uttara",
+      "schedule": [
+        {
+          "day": "thu",
+          "start": "17:00",
+          "end": "20:00",
+          "capacity": 14
+        }
+      ],
+      "experienceYears": 7,
+      "gender": "female",
+      "languages": [
+        "bn",
+        "en"
+      ],
+      "bio_en": "IBS, liver disease and digestive disorder management.",
+      "bio_bn": "আইবিএস, লিভার রোগ ও হজমের সমস্যা চিকিৎসা।"
+    },
+    {
+      "id": "d-15",
+      "name_en": "Dr. Habibur Rahman",
+      "name_bn": "ডা. হাবিবুর রহমান",
+      "bmdcNo": "A-51115",
+      "degrees": [
+        "MBBS",
+        "FCPS (Neurology)"
+      ],
+      "specialityId": "neurology",
+      "fee": 1500,
+      "mode": "physical",
+      "division": "Dhaka",
+      "district": "Dhaka",
+      "area": "Banani",
+      "schedule": [
+        {
+          "day": "sun",
+          "start": "17:00",
+          "end": "20:00",
+          "capacity": 14
+        },
+        {
+          "day": "wed",
+          "start": "17:00",
+          "end": "20:00",
+          "capacity": 14
+        }
+      ],
+      "experienceYears": 18,
+      "gender": "male",
+      "languages": [
+        "bn",
+        "en"
+      ],
+      "bio_en": "Stroke rehabilitation, epilepsy and movement disorder specialist.",
+      "bio_bn": "স্ট্রোক পুনর্বাসন, মৃগীরোগ ও মুভমেন্ট ডিসঅর্ডার বিশেষজ্ঞ।"
+    },
+    {
+      "id": "d-16",
+      "name_en": "Dr. Momena Begum",
+      "name_bn": "ডা. মোমেনা বেগম",
+      "bmdcNo": "A-51116",
+      "degrees": [
+        "MBBS",
+        "MD (Neurology)"
+      ],
+      "specialityId": "neurology",
+      "fee": 1200,
+      "mode": "physical",
+      "division": "Khulna",
+      "district": "Khulna",
+      "area": "Sonadanga",
+      "schedule": [
+        {
+          "day": "mon",
+          "start": "16:00",
+          "end": "19:00",
+          "capacity": 12
+        }
+      ],
+      "experienceYears": 11,
+      "gender": "female",
+      "languages": [
+        "bn",
+        "en"
+      ],
+      "bio_en": "Migraine, neuropathy and headache clinic consultations.",
+      "bio_bn": "মাইগ্রেন, নিউরোপ্যাথি ও মাথাব্যথা ক্লিনিক পরামর্শ।"
+    },
+    {
+      "id": "d-17",
+      "name_en": "Dr. Selina Parvin",
+      "name_bn": "ডা. সেলিনা পারভীন",
+      "bmdcNo": "A-51117",
+      "degrees": [
+        "MBBS",
+        "FCPS (Medicine)"
+      ],
+      "specialityId": "general-medicine",
+      "fee": 700,
+      "mode": "physical",
+      "division": "Dhaka",
+      "district": "Dhaka",
+      "area": "Mirpur",
+      "schedule": [
+        {
+          "day": "sat",
+          "start": "17:00",
+          "end": "20:00",
+          "capacity": 18
+        },
+        {
+          "day": "mon",
+          "start": "17:00",
+          "end": "20:00",
+          "capacity": 18
+        },
+        {
+          "day": "thu",
+          "start": "17:00",
+          "end": "20:00",
+          "capacity": 18
+        }
+      ],
+      "experienceYears": 10,
+      "gender": "female",
+      "languages": [
+        "bn",
+        "en"
+      ],
+      "bio_en": "Fever of unknown cause, diabetes and hypertension management.",
+      "bio_bn": "অজানা কারণে জ্বর, ডায়াবেটিস ও উচ্চ রক্তচাপ চিকিৎসা।"
+    },
+    {
+      "id": "d-18",
+      "name_en": "Dr. Asif Mahmood",
+      "name_bn": "ডা. আসিফ মাহমুদ",
+      "bmdcNo": "A-51118",
+      "degrees": [
+        "MBBS"
+      ],
+      "specialityId": "general-medicine",
+      "fee": 500,
+      "mode": "physical",
+      "division": "Sylhet",
+      "district": "Sylhet",
+      "area": "Ambarkhana",
+      "schedule": [
+        {
+          "day": "tue",
+          "start": "17:00",
+          "end": "21:00",
+          "capacity": 20
+        },
+        {
+          "day": "thu",
+          "start": "17:00",
+          "end": "21:00",
+          "capacity": 20
+        }
+      ],
+      "experienceYears": 5,
+      "gender": "male",
+      "languages": [
+        "bn"
+      ],
+      "bio_en": "First-opinion consultations, fever and common adult illnesses.",
+      "bio_bn": "প্রাথমিক পরামর্শ, জ্বর ও সাধারণ রোগের চিকিৎসা।"
+    },
+    {
+      "id": "d-19",
+      "name_en": "Dr. Rezaul Karim",
+      "name_bn": "ডা. রেজাউল করিম",
+      "bmdcNo": "A-51119",
+      "degrees": [
+        "MBBS",
+        "FCPS (Ophthalmology)"
+      ],
+      "specialityId": "ophthalmology",
+      "fee": 900,
+      "mode": "physical",
+      "division": "Dhaka",
+      "district": "Dhaka",
+      "area": "Uttara",
+      "schedule": [
+        {
+          "day": "sun",
+          "start": "16:00",
+          "end": "19:00",
+          "capacity": 16
+        },
+        {
+          "day": "thu",
+          "start": "16:00",
+          "end": "19:00",
+          "capacity": 16
+        }
+      ],
+      "experienceYears": 14,
+      "gender": "male",
+      "languages": [
+        "bn",
+        "en"
+      ],
+      "bio_en": "Cataract surgery, diabetic retinopathy and vision testing.",
+      "bio_bn": "ছানি অপারেশন, ডায়াবেটিক রেটিনোপ্যাথি ও দৃষ্টি পরীক্ষা।"
+    },
+    {
+      "id": "d-20",
+      "name_en": "Dr. Anika Tabassum",
+      "name_bn": "ডা. আনিকা তাবাসসুম",
+      "bmdcNo": "A-51120",
+      "degrees": [
+        "MBBS",
+        "DO"
+      ],
+      "specialityId": "ophthalmology",
+      "fee": 800,
+      "mode": "physical",
+      "division": "Rajshahi",
+      "district": "Rajshahi",
+      "area": "Shaheb Bazar",
+      "schedule": [
+        {
+          "day": "wed",
+          "start": "17:00",
+          "end": "20:00",
+          "capacity": 14
+        }
+      ],
+      "experienceYears": 8,
+      "gender": "female",
+      "languages": [
+        "bn",
+        "en"
+      ],
+      "bio_en": "Dry eye, conjunctivitis and paediatric eye check-ups.",
+      "bio_bn": "শুষ্ক চোখ, কনজাংটিভাইটিস ও শিশুর চোখ পরীক্ষা।"
+    }
+  ],
+  "specialities": [
+    {
+      "id": "cardiology",
+      "name_en": "Cardiology",
+      "name_bn": "হৃদরোগ",
+      "description_en": "Heart, blood pressure and chest-related problems.",
+      "description_bn": "হৃদপিণ্ড, রক্তচাপ ও বুকের সমস্যা।",
+      "icon": "heartPulse"
+    },
+    {
+      "id": "dermatology",
+      "name_en": "Dermatology",
+      "name_bn": "চর্মরোগ",
+      "description_en": "Skin, hair and allergy problems.",
+      "description_bn": "ত্বক, চুল ও অ্যালার্জির সমস্যা।",
+      "icon": "sparkles"
+    },
+    {
+      "id": "pediatrics",
+      "name_en": "Pediatrics",
+      "name_bn": "শিশুরোগ",
+      "description_en": "Newborn to teen health, growth and vaccination.",
+      "description_bn": "নবজাতক থেকে কিশোরের স্বাস্থ্য, বৃদ্ধি ও টিকা।",
+      "icon": "baby"
+    },
+    {
+      "id": "gynecology",
+      "name_en": "Gynecology",
+      "name_bn": "নারীরোগ",
+      "description_en": "Women's health, pregnancy and period problems.",
+      "description_bn": "নারীর স্বাস্থ্য, প্রেগন্যান্সি ও মাসিকের সমস্যা।",
+      "icon": "flower"
+    },
+    {
+      "id": "orthopedics",
+      "name_en": "Orthopedics",
+      "name_bn": "হাড়-জোড়া",
+      "description_en": "Bones, joints, back pain and injuries.",
+      "description_bn": "হাড়, জয়েন্ট, কোমর ব্যথা ও ইনজুরি।",
+      "icon": "bone"
+    },
+    {
+      "id": "ent",
+      "name_en": "ENT",
+      "name_bn": "নাক-কান-গলা",
+      "description_en": "Ear, nose, throat, sinus and hearing problems.",
+      "description_bn": "কান, নাক, গলা, সাইনাস ও শ্রবণের সমস্যা।",
+      "icon": "ear"
+    },
+    {
+      "id": "gastroenterology",
+      "name_en": "Gastroenterology",
+      "name_bn": "পেট ও লিভার",
+      "description_en": "Stomach, liver, acidity and digestion problems.",
+      "description_bn": "পেট, লিভার, অ্যাসিডিটি ও হজমের সমস্যা।",
+      "icon": "salad"
+    },
+    {
+      "id": "neurology",
+      "name_en": "Neurology",
+      "name_bn": "স্নায়ুরোগ",
+      "description_en": "Headache, migraine, stroke and nerve problems.",
+      "description_bn": "মাথাব্যথা, মাইগ্রেন, স্ট্রোক ও স্নায়ুর সমস্যা।",
+      "icon": "brain"
+    },
+    {
+      "id": "general-medicine",
+      "name_en": "General Medicine",
+      "name_bn": "সাধারণ চিকিৎসা",
+      "description_en": "Fever, diabetes, general check-up and first opinion.",
+      "description_bn": "জ্বর, ডায়াবেটিস, সাধারণ চেকআপ ও প্রাথমিক পরামর্শ।",
+      "icon": "stethoscope"
+    },
+    {
+      "id": "ophthalmology",
+      "name_en": "Ophthalmology",
+      "name_bn": "চক্ষু",
+      "description_en": "Eyes, vision, redness and dryness problems.",
+      "description_bn": "চোখ, দৃষ্টিশক্তি, চোখ লাল ও শুষ্কতার সমস্যা।",
+      "icon": "eye"
+    }
+  ],
+  "symptoms": [
+    {
+      "id": "fever",
+      "keywords_en": [
+        "fever",
+        "high temperature"
+      ],
+      "keywords_bn": [
+        "জ্বর"
+      ],
+      "specialityId": "general-medicine",
+      "popular": true
+    },
+    {
+      "id": "chest-pain",
+      "keywords_en": [
+        "chest pain",
+        "chest pressure"
+      ],
+      "keywords_bn": [
+        "বুকে ব্যথা",
+        "বুকে চাপ"
+      ],
+      "specialityId": "cardiology",
+      "emergency": true,
+      "popular": true
+    },
+    {
+      "id": "headache",
+      "keywords_en": [
+        "headache",
+        "head pain"
+      ],
+      "keywords_bn": [
+        "মাথা ব্যথা",
+        "মাথাব্যথা"
+      ],
+      "specialityId": "neurology",
+      "popular": true
+    },
+    {
+      "id": "stomach-pain",
+      "keywords_en": [
+        "stomach pain",
+        "belly pain",
+        "abdominal pain"
+      ],
+      "keywords_bn": [
+        "পেট ব্যথা",
+        "পেটে ব্যথা"
+      ],
+      "specialityId": "gastroenterology",
+      "popular": true
+    },
+    {
+      "id": "skin-problem",
+      "keywords_en": [
+        "skin problem",
+        "rash",
+        "itching",
+        "skin rash"
+      ],
+      "keywords_bn": [
+        "চর্মের সমস্যা",
+        "চুলকানি",
+        "র‍্যাশ",
+        "চর্মরোগ"
+      ],
+      "specialityId": "dermatology",
+      "popular": true
+    },
+    {
+      "id": "acidity",
+      "keywords_en": [
+        "acidity",
+        "gas",
+        "heartburn"
+      ],
+      "keywords_bn": [
+        "গ্যাস",
+        "অ্যাসিডিটি",
+        "খাবারের পরে জ্বালা"
+      ],
+      "specialityId": "gastroenterology"
+    },
+    {
+      "id": "heart-attack",
+      "keywords_en": [
+        "heart attack"
+      ],
+      "keywords_bn": [
+        "হার্ট অ্যাটাক"
+      ],
+      "specialityId": "cardiology",
+      "emergency": true
+    },
+    {
+      "id": "palpitations",
+      "keywords_en": [
+        "palpitations",
+        "heart racing"
+      ],
+      "keywords_bn": [
+        "বুক ধড়ফড়",
+        "হৃদস্পন্দন দ্রুত"
+      ],
+      "specialityId": "cardiology"
+    },
+    {
+      "id": "blood-pressure",
+      "keywords_en": [
+        "high blood pressure",
+        "bp problem"
+      ],
+      "keywords_bn": [
+        "উচ্চ রক্তচাপ",
+        "রক্তচাপ"
+      ],
+      "specialityId": "cardiology"
+    },
+    {
+      "id": "breathing-difficulty",
+      "keywords_en": [
+        "difficulty breathing",
+        "shortness of breath",
+        "cannot breathe"
+      ],
+      "keywords_bn": [
+        "শ্বাসকষ্ট",
+        "শ্বাস নিতে কষ্ট"
+      ],
+      "specialityId": "general-medicine",
+      "emergency": true
+    },
+    {
+      "id": "diabetes",
+      "keywords_en": [
+        "diabetes",
+        "sugar problem"
+      ],
+      "keywords_bn": [
+        "ডায়াবেটিস",
+        "সুগার"
+      ],
+      "specialityId": "general-medicine"
+    },
+    {
+      "id": "child-fever",
+      "keywords_en": [
+        "child fever",
+        "baby fever"
+      ],
+      "keywords_bn": [
+        "শিশুর জ্বর",
+        "বাচ্চার জ্বর"
+      ],
+      "specialityId": "pediatrics"
+    },
+    {
+      "id": "child-vaccination",
+      "keywords_en": [
+        "child vaccination",
+        "baby vaccine"
+      ],
+      "keywords_bn": [
+        "শিশুর টিকা",
+        "টিকাদান"
+      ],
+      "specialityId": "pediatrics"
+    },
+    {
+      "id": "child-growth",
+      "keywords_en": [
+        "child growth",
+        "baby not gaining weight"
+      ],
+      "keywords_bn": [
+        "শিশুর বৃদ্ধি",
+        "ওজন কম"
+      ],
+      "specialityId": "pediatrics"
+    },
+    {
+      "id": "pregnancy-checkup",
+      "keywords_en": [
+        "pregnancy checkup",
+        "antenatal"
+      ],
+      "keywords_bn": [
+        "প্রেগন্যান্সি চেকআপ",
+        "গর্ভবতী চেকআপ"
+      ],
+      "specialityId": "gynecology"
+    },
+    {
+      "id": "period-problems",
+      "keywords_en": [
+        "period problems",
+        "irregular period"
+      ],
+      "keywords_bn": [
+        "মাসিকের সমস্যা",
+        "অনিয়মিত মাসিক"
+      ],
+      "specialityId": "gynecology"
+    },
+    {
+      "id": "white-discharge",
+      "keywords_en": [
+        "white discharge"
+      ],
+      "keywords_bn": [
+        "সাদা স্রাব"
+      ],
+      "specialityId": "gynecology"
+    },
+    {
+      "id": "joint-pain",
+      "keywords_en": [
+        "joint pain",
+        "knee pain"
+      ],
+      "keywords_bn": [
+        "জয়েন্ট ব্যথা",
+        "হাঁটু ব্যথা",
+        "হাড়ের ব্যথা"
+      ],
+      "specialityId": "orthopedics"
+    },
+    {
+      "id": "back-pain",
+      "keywords_en": [
+        "back pain",
+        "lower back pain"
+      ],
+      "keywords_bn": [
+        "কোমর ব্যথা",
+        "পিঠ ব্যথা"
+      ],
+      "specialityId": "orthopedics"
+    },
+    {
+      "id": "fracture",
+      "keywords_en": [
+        "fracture",
+        "broken bone"
+      ],
+      "keywords_bn": [
+        "হাড় ভাঙা",
+        "ফ্র্যাকচার"
+      ],
+      "specialityId": "orthopedics",
+      "emergency": true
+    },
+    {
+      "id": "ear-pain",
+      "keywords_en": [
+        "ear pain",
+        "earache"
+      ],
+      "keywords_bn": [
+        "কানে ব্যথা",
+        "কান ব্যথা"
+      ],
+      "specialityId": "ent"
+    },
+    {
+      "id": "sore-throat",
+      "keywords_en": [
+        "sore throat",
+        "throat pain"
+      ],
+      "keywords_bn": [
+        "গলা ব্যথা",
+        "গলা জ্বালা"
+      ],
+      "specialityId": "ent"
+    },
+    {
+      "id": "sinus",
+      "keywords_en": [
+        "sinus",
+        "blocked nose"
+      ],
+      "keywords_bn": [
+        "সাইনাস",
+        "নাক বন্ধ"
+      ],
+      "specialityId": "ent"
+    },
+    {
+      "id": "hearing-loss",
+      "keywords_en": [
+        "hearing loss",
+        "cannot hear"
+      ],
+      "keywords_bn": [
+        "শ্রবণ সমস্যা",
+        "কানে শুনতে সমস্যা"
+      ],
+      "specialityId": "ent"
+    },
+    {
+      "id": "migraine",
+      "keywords_en": [
+        "migraine"
+      ],
+      "keywords_bn": [
+        "মাইগ্রেন",
+        "অর্ধশিরাবেদনা"
+      ],
+      "specialityId": "neurology"
+    },
+    {
+      "id": "dizziness",
+      "keywords_en": [
+        "dizziness",
+        "vertigo"
+      ],
+      "keywords_bn": [
+        "মাথা ঘোরা",
+        "ভারসাগলী"
+      ],
+      "specialityId": "neurology"
+    },
+    {
+      "id": "seizure",
+      "keywords_en": [
+        "seizure",
+        "convulsion",
+        "fits"
+      ],
+      "keywords_bn": [
+        "খিঁচুনি",
+        "মৃগীরোগ"
+      ],
+      "specialityId": "neurology",
+      "emergency": true
+    },
+    {
+      "id": "stroke-signs",
+      "keywords_en": [
+        "stroke",
+        "face drooping",
+        "one side weakness",
+        "slurred speech"
+      ],
+      "keywords_bn": [
+        "স্ট্রোক",
+        "অর্ধাঙ্গী",
+        "মুখ বাঁকা",
+        "কথা বলতে সমস্যা"
+      ],
+      "specialityId": "neurology",
+      "emergency": true
+    },
+    {
+      "id": "vision-problem",
+      "keywords_en": [
+        "blurred vision",
+        "eye problem",
+        "eye redness"
+      ],
+      "keywords_bn": [
+        "চোখে ঝাপসা দেখা",
+        "চোখের সমস্যা",
+        "চোখ লাল"
+      ],
+      "specialityId": "ophthalmology"
+    },
+    {
+      "id": "unconscious",
+      "keywords_en": [
+        "unconscious",
+        "fainted",
+        "severe bleeding"
+      ],
+      "keywords_bn": [
+        "অজ্ঞান",
+        "অচেতন",
+        "প্রচণ্ড রক্তক্ষরণ"
+      ],
+      "specialityId": "general-medicine",
+      "emergency": true
+    }
+  ],
+  "staff": [
+    {
+      "id": "st-01",
+      "name": "Rahim Uddin",
+      "role": "admin",
+      "phone": "01711000001",
+      "active": true
+    },
+    {
+      "id": "st-02",
+      "name": "Nusrat Jahan",
+      "role": "staff",
+      "phone": "01711000002",
+      "active": true
+    },
+    {
+      "id": "st-03",
+      "name": "Kamal Hossain",
+      "role": "staff",
+      "phone": "01711000003",
+      "active": true
+    },
+    {
+      "id": "st-04",
+      "name": "Sadia Islam",
+      "role": "staff",
+      "phone": "01711000004",
+      "active": false
+    }
+  ],
+  "commissions": {
+    "d-01": 20,
+    "d-02": 15,
+    "d-03": 18,
+    "d-04": 22,
+    "d-05": 15,
+    "d-06": 20,
+    "d-07": 25,
+    "d-08": 15,
+    "d-09": 18,
+    "d-10": 20,
+    "d-11": 15,
+    "d-12": 22,
+    "d-13": 18,
+    "d-14": 20,
+    "d-15": 15,
+    "d-16": 25,
+    "d-17": 18,
+    "d-18": 20,
+    "d-19": 15,
+    "d-20": 22
+  }
+}

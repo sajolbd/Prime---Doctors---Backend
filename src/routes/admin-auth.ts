@@ -1,0 +1,30 @@
+import { Router } from 'express';
+import bcrypt from 'bcryptjs';
+import { Staff } from '../models/staff.js';
+import { ADMIN_COOKIE, attachAdmin, cookieOptions, signAdminToken } from '../middleware/auth.js';
+
+export const adminAuthRouter = Router();
+
+adminAuthRouter.post('/login', async (req, res) => {
+  const username = String(req.body?.username ?? '').trim().toLowerCase();
+  const password = String(req.body?.password ?? '');
+
+  const staff = await Staff.findOne({ username });
+  if (!staff || !staff.active || !(await bcrypt.compare(password, staff.passwordHash))) {
+    return res.status(401).json({ error: 'invalid_credentials' });
+  }
+
+  const payload = { sub: String(staff._id), username: staff.username, role: staff.role };
+  res.cookie(ADMIN_COOKIE, signAdminToken(payload), cookieOptions(60 * 60 * 24 * 7));
+  res.json({ user: { username: staff.username, role: staff.role } });
+});
+
+adminAuthRouter.get('/me', attachAdmin, (req, res) => {
+  if (!req.admin) return res.json({ user: null });
+  res.json({ user: { username: req.admin.username, role: req.admin.role } });
+});
+
+adminAuthRouter.post('/logout', (_req, res) => {
+  res.clearCookie(ADMIN_COOKIE, { path: '/' });
+  res.json({ ok: true });
+});
