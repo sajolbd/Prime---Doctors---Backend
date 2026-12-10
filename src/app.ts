@@ -19,11 +19,13 @@ import { cmsRouter } from './routes/cms.js';
 // - locally: src/server.ts (listen + DB connect)
 // - Vercel:  api/index.ts (serverless, DB connected per invocation)
 
-/** CLIENT_ORIGIN may list several allowed website origins, comma-separated. */
+/** CLIENT_ORIGIN may list several allowed website origins, comma-separated.
+ * Trailing slashes are stripped so `https://site.vercel.app/` and the origin
+ * browsers actually send (`https://site.vercel.app`) both match. */
 function parseOrigins(raw: string): string[] {
   return raw
     .split(',')
-    .map((origin) => origin.trim())
+    .map((origin) => origin.trim().replace(/\/+$/, ''))
     .filter(Boolean);
 }
 
