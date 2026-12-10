@@ -2,7 +2,9 @@ import 'dotenv/config';
 
 function required(name: string): string {
   const value = process.env[name];
-  if (!value) throw new Error(`Missing env var: ${name}`);
+  if (!value) {
+    throw new Error(`Missing env var: ${name} — set it in Vercel (Settings → Environment Variables) or .env locally`);
+  }
   return value;
 }
 

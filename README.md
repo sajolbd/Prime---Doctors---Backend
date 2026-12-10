@@ -57,6 +57,22 @@ All routes live under `/api`.
 
 Serial numbers are assigned automatically at booking time (slot capacity + 1) and admins can override them per appointment via `PATCH /appointments/:id/serial`.
 
+## Deploy to Vercel
+
+The same codebase runs locally (`src/server.ts`) and on Vercel serverless (`api/index.ts`, routed by `vercel.json`). On Vercel, set these in **Project → Settings → Environment Variables**:
+
+| Key | Value |
+|---|---|
+| `MONGODB_URI` | Atlas connection string ending in `/prime-doctors` |
+| `JWT_SECRET` | Long random string (use a different one than local dev) |
+| `CLIENT_ORIGIN` | Website URL(s), comma-separated (e.g. `http://localhost:3000,https://your-site.vercel.app`) |
+
+Notes:
+
+- MongoDB Atlas network access must allow connections from Vercel's dynamic IPs — for a demo that means `0.0.0.0/0`. Restrict + rotate credentials before real production use.
+- On Vercel, auth cookies are automatically issued as `SameSite=None; Secure` (website and API live on different domains); locally they stay `SameSite=Lax`.
+- Push to `main` and Vercel redeploys automatically. Verify with `GET /api/health`.
+
 ## Related apps
 
 - `Prime Doctors - Website` — patient-facing site (Next.js, port 3000)

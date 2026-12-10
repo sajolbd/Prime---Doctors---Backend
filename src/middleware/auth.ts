@@ -27,10 +27,13 @@ export function signAdminToken(payload: AdminTokenPayload): string {
 }
 
 export function cookieOptions(maxAgeSeconds: number) {
+  // On Vercel the website and API live on different domains, so the auth
+  // cookie must be SameSite=None+Secure to survive the cross-site request.
+  const onVercel = process.env.VERCEL === '1';
   return {
     httpOnly: true,
-    sameSite: 'lax' as const,
-    secure: process.env.NODE_ENV === 'production',
+    sameSite: (onVercel ? 'none' : 'lax') as 'none' | 'lax',
+    secure: onVercel || process.env.NODE_ENV === 'production',
     maxAge: maxAgeSeconds * 1000,
   };
 }
